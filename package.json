@@ -1,0 +1,26 @@
+{
+  "name": "jwt-inspect",
+  "version": "0.1.0",
+  "description": "A zero-dependency JWT inspector CLI. Decode, pretty-print, and verify signatures using only Node's built-in crypto module.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "jwt-inspect": "dist/main.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx src/main.ts",
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
