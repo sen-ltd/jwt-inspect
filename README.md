@@ -109,3 +109,9 @@ Similarly, `--alg RS256` tells the verifier "only accept RS256 on this token", w
 ## License
 
 MIT
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 dev.to: https://dev.to/sendotltd/i-wrote-a-jwt-verifier-in-150-lines-you-probably-shouldnt-but-heres-what-i-learned-m80
+<!-- /sen-publish:links -->
